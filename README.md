@@ -11,6 +11,7 @@ Open to **remote full-stack opportunities**.
 - **Databases:** MySQL, PostgreSQL, Oracle, HFSQL
 - **Infrastructure:** Linux server administration, Windows Server, DNS/SSL/cPanel
 - **Practices:** Git, REST APIs, automated testing (Pest, PHPUnit)
+- **Currently learning:** React, React Native (training completed, hands-on projects in progress)
 
 ### Featured projects
 - **[Cilaris](https://github.com/frijoseph/cilarisfotus)** — Multi-tenant WhatsApp Business CRM SaaS built with Laravel 13, Livewire, real-time messaging (Reverb), and a multi-provider AI agent. Covered by 47 automated tests.
